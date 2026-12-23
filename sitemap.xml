@@ -1,3 +1,4 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
@@ -20,6 +21,12 @@
   </url>
   <url>
     <loc>https://michaelanderson.uk/contact/</loc>
+  </url>
+  <url>
+    <loc>https://michaelanderson.uk/projects/ai-governance-framework/</loc>
+  </url>
+  <url>
+    <loc>https://michaelanderson.uk/projects/supplier-performance-management/</loc>
   </url>
   <url>
     <loc>https://michaelanderson.uk/projects/enterprise-technology-digital-solutions/</loc>
