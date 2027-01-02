@@ -871,3 +871,25 @@ details[open]>.experience-summary{background:var(--tint)}
 .navy-section .recommendation-carousel .dots button {
   color: var(--sage);
 }
+
+/* Prevent browser-default blue button text */
+
+button {
+  color: inherit;
+}
+
+/* Mobile navigation close button */
+
+.menu-top button {
+  color: var(--navy);
+}
+
+.menu-top button:hover {
+  color: var(--teal);
+}
+
+/* Highlight the current mobile navigation page */
+
+dialog nav a[aria-current="page"] {
+  color: var(--teal);
+}
