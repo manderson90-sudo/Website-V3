@@ -861,3 +861,13 @@ details[open]>.experience-summary{background:var(--tint)}
 .site-footer :focus-visible {
   outline-color: var(--sage);
 }
+
+/* Recommendation carousel dot colours */
+
+.recommendation-carousel .dots button {
+  color: var(--teal);
+}
+
+.navy-section .recommendation-carousel .dots button {
+  color: var(--sage);
+}
